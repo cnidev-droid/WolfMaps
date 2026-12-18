@@ -6,6 +6,10 @@ WolfMap is a WPF application written in C# that allows you to explore the origin
 
 The application reads the original game data files directly and lets you examine maps and game resources.
 
+## Screenshot
+
+![WolfMap Main Window](Screenshots/WolfMap_MainWindow.png)
+
 ## Features
 
 - Browse the original Wolfenstein 3D maps.
