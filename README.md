@@ -64,6 +64,7 @@ Download source:
 [Wolfenstein 3D – DOS Games Archive](https://www.dosgamesarchive.com/download/wolfenstein-3d/)
 
 **Note:** The download source is an external archive and is not an official id Software download site.
+**Important:** After the installation has completed successfully, close and restart WolfMaps. The program needs to be restarted to detect and load the newly installed data files.
 
 ## License and Copyright
 
