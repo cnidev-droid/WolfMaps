@@ -789,7 +789,7 @@ namespace WolfMaps
                     return;
 
                 MessageBox.Show(
-                    "Wolfenstein 3D version 1.0 data files were successfully installed!",
+                    "Wolfenstein 3D version 1.0 data files were successfully installed!\nPlease restart WolfMaps to load the installed data files.",
                     "Installation complete",
                     MessageBoxButton.OK,
                     MessageBoxImage.Information);
